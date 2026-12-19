@@ -217,4 +217,4 @@ def apply_preprocessing(ov_function: Model, argv: argparse.Namespace):
                 if node_name in ov_input.get_tensor().get_names():
                     log.debug('Clearing guessed layout {} for {}'
                               .format(layout_value['source_layout'], node_name))
-                ov_function.get_parameters()[idx].layout = Layout()
+                    ov_function.get_parameters()[idx].layout = Layout()
